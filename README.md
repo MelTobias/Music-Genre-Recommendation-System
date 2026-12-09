@@ -12,6 +12,8 @@ Dataset: Spotify Tracks Dataset from Kaggle
   - **unique_tracks.csv**: maps only 1 unique 'track_id' per song
   - **user_data.csv**: simulates user preferences for 1,000 users
   - **user_interactions**: simulates 150 user interactions with tracks and genres
+- `lr_baseline.ipynb`: runs the logistic regression baseline model
+- `audio_feature_xgboost.ipynb`: runs the XGBoost model
 - `content_based_knn.ipynb`: runs the content-based filtering KNN model
 - `user_based_knn.ipynb`: runs the collaborative filtering KNN model
 - `hybrid_knn.ipynb`: runs the hybrid KNN model
